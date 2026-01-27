@@ -129,10 +129,10 @@ $pdf->SetFont('Times', '', 14);
 $pdf->Cell(0, 0, '          ____________________________                    ____________________________', 0, 0, 'L');
 $pdf->Ln(5);
 $pdf->SetFont('Times', 'B', 14);
-$pdf->Cell(0, 12, '                    Vice Chancellor                                                          Director', 0, 0, 'L');
+$pdf->Cell(0, 12, '                                 Dean                                                                Director', 0, 0, 'L');
 
 $pdf->Ln(10);
-$pdf->Cell(0, 8, '      Harare Institute of Technology                                      Technology Transfer,', 0, 0, 'L');
+$pdf->Cell(0, 8, '     School of Engineering and Technology                        Technology Transfer,', 0, 0, 'L');
 $pdf->Ln(8);
 $pdf->Cell(0, 8, '                                                                                        Licensing & Commercialization', 0, 0, 'L');
 $pdf->Ln(8);

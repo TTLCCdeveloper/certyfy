@@ -129,13 +129,13 @@ $pdf->Cell(0, 0, '          ____________________________                    ____
 $pdf->Ln(5);
 $pdf->SetTextColor(63, 71, 146);
 $pdf->SetFont('Times', 'B', 14);
-$pdf->Cell(0, 12, '                    Vice Chancellor                                                          Director', 0, 0, 'L');
+$pdf->Cell(0, 12, '                                 Dean                                                                Director', 0, 0, 'L');
 //$pdf->Cell(0,12, 'Director', 0, 1, 'R');
 $pdf->Ln(10);
-$pdf->Cell(0, 8, '      Harare Institute of Technology                                      Technology Transfer,', 0, 0, 'L');
+$pdf->Cell(0, 8, ' School of Information Science and Technology               Technology Transfer,', 0, 0, 'L');
 //$pdf->Cell(0, 8, 'Technology Transfer,', 0, 0, 'R');
 $pdf->Ln(8);
-$pdf->Cell(0, 8, '                                                                                        Licensing & Commercialization', 0, 0, 'L');
+$pdf->Cell(0, 8, '                                                                                      Licensing & Commercialization', 0, 0, 'L');
 $pdf->Ln(8);
 $pdf->Cell(0, 8, '                                                                                                         Centre', 0, 0, 'L');
 $pdf->Ln(35);
