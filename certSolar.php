@@ -84,12 +84,12 @@ $pdf->Cell(0, 0, $info['fname'], 0, 1, 'C');
 $pdf->Ln(10);
 $pdf->SetTextColor(9, 30, 62);
 $pdf->SetFont('Times', '', 12);
-$pdf->Cell(0, 0, 'has successfully undergone a short course training in', 0, 1, 'C');
+$pdf->Cell(0, 0, 'has successfully undergone training in', 0, 1, 'C');
 $pdf->Ln(15);
 // Add the course
 $pdf->SetFont('Times', 'B', 20);
 $pdf->SetTextColor(63, 71, 146);
-$pdf->Cell(0, 0,  'SOLAR PHOTOVOLTAICS SYSTEMS ', 0, 1, 'C');
+$pdf->Cell(0, 0,  'SOLAR PHOTOVOLTAICS SYSTEMS LEVEL 1', 0, 1, 'C');
 $pdf->Ln(20);
 $pdf->SetFont('Times', '', 14);
 $pdf->SetTextColor(63, 71, 146);
@@ -114,7 +114,7 @@ $pdf->SetTextColor(63, 71, 146);
 $pdf->Ln(10);
 //Add the score
 $pdf->SetFont('Times', 'B',14);
-$pdf->Cell(0, 0,  'Overall Decision: '.$info['score']. '%', 0, 1, 'C');
+$pdf->Cell(0, 0,  'Overall Decision:  Pass ('.$info['score'].')%', 0, 1, 'C');
 $pdf->Ln(15);
 // Add the date
 $pdf->SetTextColor(63, 71, 146);
@@ -141,7 +141,7 @@ $pdf->Ln(35);
 //$pdf->Ln(5);
 $pdf->SetTextColor(255, 0, 0);
 $pdf->SetFont('Times', '', 14);
-$pdf->Cell(0, 0, 'HITLC2'.$info['id'], 0, 1, 'R');
+$pdf->Cell(0, 0, 'HITLC2'.$info['id']-10, 0, 1, 'R');
 $pdf->Ln(10);
 
 
